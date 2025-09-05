@@ -21,6 +21,11 @@
 body {
   background-color: var(--grey100);
   font-family: "Barlow Semi Condensed", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
 }
 
 .purpleDiv {
@@ -124,3 +129,4 @@ main {
     z-index: 0;
   }
 }
+
